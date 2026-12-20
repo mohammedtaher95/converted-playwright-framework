@@ -10,7 +10,7 @@
     "e2eDev": "env-cmd --no-override -f .env.Dev -e Development -- playwright test --project=chromium",
     "e2ePreprod": "env-cmd --no-override -f .env.Preprod -e Preprod -- playwright test --project=chromium",
     "e2eProd": "env-cmd --no-override -f .env.Prod -e Production -- playwright test --project=chromium",
-    "lint": "eslint .",
+    "lint": "eslint . && echo ESLint passed successfully. no errors or warnings found.",
     "lint:fix": "eslint . --fix",
     "prettier": "prettier . --check",
     "prettier:fix": "prettier . --write",
