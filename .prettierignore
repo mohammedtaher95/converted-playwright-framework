@@ -1,0 +1,14 @@
+node_modules/
+.yarn/
+.git/
+.ai/
+.husky/_/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+yarn.lock
+Jenkinsfile
+.env.*
+!.env.example

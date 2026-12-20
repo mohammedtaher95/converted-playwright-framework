@@ -1,0 +1,41 @@
+{
+  "name": "converted-playwright-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript Playwright conversion of the AIM Tech Selenium UI framework",
+  "scripts": {
+    "e2e": "playwright test --project=chromium",
+    "e2eAPI": "playwright test",
+    "e2eUI": "playwright test --project=chromium --ui",
+    "e2eDev": "env-cmd --no-override -f .env.Dev -e Development -- playwright test --project=chromium",
+    "e2ePreprod": "env-cmd --no-override -f .env.Preprod -e Preprod -- playwright test --project=chromium",
+    "e2eProd": "env-cmd --no-override -f .env.Prod -e Production -- playwright test --project=chromium",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "prettier": "prettier . --check",
+    "prettier:fix": "prettier . --write",
+    "typecheck": "tsc --noEmit",
+    "commitlint": "commitlint",
+    "pre-commit": "yarn lint && yarn prettier",
+    "prepare": "husky"
+  },
+  "packageManager": "yarn@4.19.0",
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/parser": "^8.76.0",
+    "dotenv": "^18.0.10",
+    "env-cmd": "^11.0.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-playwright": "^1.0.0",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3"
+  }
+}

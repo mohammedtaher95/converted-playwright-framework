@@ -1,0 +1,21 @@
+node_modules/
+.yarn/
+.pnp.*
+
+# Local environment overrides; shared non-secret environment files remain tracked.
+.env.local
+.env.*.local
+
+# Playwright output
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+/playwright/.tmp/
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
